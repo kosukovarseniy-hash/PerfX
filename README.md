@@ -60,5 +60,10 @@ Open in Android Studio (AGP 9.4+, Kotlin built-in, Kotlin DSL), sync Gradle, and
 
 ## Credits
 
-- Author & Maintainer: [kosukovarseniy-hash](https://github.com/kosukovarseniy-hash)
-- Built with AI assistance (Gemini)
+- Author & Maintainer: Gemini Helium
+- Co-Founder: Gemini 4 Hydrogen
+- Hype Team: Gemini 3.8 Flash
+- The horse: Ryzen3100
+- Vibe-focused DJ: Galaxy Buds67 Pro Ultra ещкере
+- Best phone ever: Galaxy S23 Ultra 
+- Built with [kosukovarseniy-hash](https://github.com/kosukovarseniy-hash)
