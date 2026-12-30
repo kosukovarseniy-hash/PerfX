@@ -148,4 +148,4 @@ P.s. Никогда не читал ридми и начинать не план
 - The horse: Ryzen3100
 - Vibe-focused DJ: Galaxy Buds67 Pro Ultra ещкере
 - Best phone ever: Galaxy S23 Ultra
-- Built with kosukovarseniy-hash
+- Built with [kosukovarseniy-hash](https://github.com/kosukovarseniy-hash)
