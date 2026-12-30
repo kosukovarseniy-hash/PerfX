@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Perf X</string>
+    <string name="tile_pin_label">Perf X: Pin</string>
+    <string name="tile_pinned">Pinned</string>
+    <string name="tile_unpinned">Unpinned</string>
+    <string name="shortcut_enable">Enable</string>
+    <string name="shortcut_disable">Disable</string>
+    <string name="shortcut_toggle">Toggle</string>
+    <string name="notif_channel_name">Background service</string>
+    <string name="notif_text">Perf X</string>
+    <string name="accessibility_desc">Detects when selected games launch and automatically shows or hides the Perf X overlay without background polling.</string>
+
+    <string name="main_subtitle">Performance Monitor • From OneUI • For OneUI</string>
+
+    <string name="section_permissions">PERMISSIONS</string>
+    <string name="btn_grant">Grant</string>
+    <string name="btn_enable_action">Enable</string>
+    <string name="btn_request">Request</string>
+    <string name="btn_open">Open</string>
+    <string name="perm_overlay_ok">Display over other apps: ✓</string>
+    <string name="perm_overlay_missing">Display over other apps: No</string>
+    <string name="perm_overlay_hint">Please grant &quot;Display over other apps&quot;</string>
+    <string name="perm_usage_ok">App detection (fallback): ✓</string>
+    <string name="perm_usage_missing">App detection (fallback): No</string>
+    <string name="perm_a11y_ok">Accessibility (auto-start): ✓</string>
+    <string name="perm_a11y_missing">Accessibility (auto-start): No</string>
+    <string name="perm_a11y_toast">Installed apps → Perf X → On</string>
+    <string name="perm_a11y_hint">If Android blocks Accessibility, open App info → Perf X → ⋮ → Allow restricted settings.</string>
+    <string name="perm_shizuku_connected">Shizuku: ✓ connected</string>
+    <string name="perm_shizuku_granted">Shizuku: ✓ granted</string>
+    <string name="perm_shizuku_need_perm">Shizuku: permission needed</string>
+    <string name="perm_shizuku_not_running">Shizuku: not running</string>
+    <string name="toast_shizuku_connected">Shizuku connected</string>
+    <string name="toast_shizuku_start_first">Start the Shizuku app first</string>
+    <string name="toast_shizuku_already_active">Shizuku is already active</string>
+    <string name="toast_shizuku_connect_first">Connect Shizuku first</string>
+
+    <string name="section_controls">WIDGET CONTROLS</string>
+    <string name="btn_on">On</string>
+    <string name="btn_off">Off</string>
+    <string name="btn_toggle">Toggle</string>
+    <string name="btn_pin">Pin widget (pass touches through)</string>
+    <string name="btn_unpin">Unpin widget (touches pass through)</string>
+    <string name="btn_reset_pos">Reset widget position</string>
+    <string name="toast_pos_reset">Widget position reset</string>
+    <string name="label_auto_collapse">Auto-collapse after 10 s</string>
+    <string name="controls_hint">1 tap — collapse • hold &amp; drag — move • 2 taps — quick menu. You can always unpin via Quick Settings tile.</string>
+
+    <string name="section_layout">DEFAULT LAYOUT</string>
+    <string name="layout_vertical">Vertical</string>
+    <string name="layout_horizontal">Horizontal</string>
+    <string name="layout_square">Square</string>
+    <string name="layout_vertical_short">Vert.</string>
+    <string name="layout_horizontal_short">Horiz.</string>
+    <string name="layout_square_short">Grid</string>
+
+    <string name="section_metrics">METRICS &amp; ORDER (DRAG BY ≡)</string>
+    <string name="metric_desc_fps">Frames/sec • 0–60/120 Hz (&lt;30 red)</string>
+    <string name="metric_desc_cpu">Processor • 0–100%</string>
+    <string name="metric_desc_gpu">Graphics • 0–100%</string>
+    <string name="metric_desc_temp">Battery • 10–45 °C</string>
+    <string name="metric_desc_socd">SOCD sensor • 0–80 °C</string>
+    <string name="metric_desc_ram">Memory • 0–100%</string>
+    <string name="metric_desc_ping">TCP / HTTP ping • 0–200 ms</string>
+
+    <string name="section_appearance">WIDGET APPEARANCE</string>
+    <string name="label_bg_alpha">Background opacity: %1$d%%</string>
+    <string name="label_content_alpha">Text &amp; bars opacity: %1$d%%</string>
+    <string name="label_bg_color">Widget background color</string>
+    <string name="btn_pick">Choose</string>
+    <string name="label_border">Thin border (outline)</string>
+    <string name="label_border_color">Border color</string>
+    <string name="label_scale">Scale: %1$d%%</string>
+    <string name="btn_reset">Reset</string>
+    <string name="label_narrow_mode">Narrow mode</string>
+    <string name="desc_narrow_mode">Makes the floating window more compact</string>
+    <string name="narrow_on">Narrow mode: On</string>
+    <string name="narrow_off">Narrow mode: Off</string>
+
+    <string name="section_telemetry">POLLING, PING &amp; SOCD SENSOR</string>
+    <string name="label_poll_interval">Metrics interval (sec, 0.01 – 7200):</string>
+    <string name="label_ping_interval">Ping interval (sec, 0.01 – 7200):</string>
+    <string name="btn_ok">OK</string>
+    <string name="toast_interval_range">Enter a number from 0.01 to 7200</string>
+    <string name="toast_poll_saved">Metrics: %1$s s</string>
+    <string name="toast_ping_saved">Ping: %1$s s</string>
+    <string name="hint_poll_default">Recommended: 0.5–1.0 s.</string>
+    <string name="hint_poll_warn">⚠ Higher CPU load in games (recommended: 0.5–1.0 s).</string>
+    <string name="hint_poll_critical">⚠ Very high CPU load, heat &amp; battery drain!</string>
+    <string name="hint_ping_default">Recommended: 1.0–2.0 s.</string>
+    <string name="hint_ping_warn">⚠ Frequent ping increases network &amp; battery usage.</string>
+    <string name="label_ping_mode">Ping mode:</string>
+    <string name="ping_mode_auto">Auto</string>
+    <string name="ping_mode_tcp">TCP</string>
+    <string name="ping_mode_http">HTTP</string>
+    <string name="hint_ping_mode">Auto: uses TCP without VPN, switches to HTTP 204 when VPN is active.</string>
+    <string name="hint_ping_host">TCP server (8.8.8.8) or http(s)://...</string>
+    <string name="toast_ping_host_saved">Ping server: %1$s</string>
+    <string name="label_thermal_sensor">SOCD sensor: %1$s</string>
+    <string name="toast_sensors_unavailable">Sensor list unavailable</string>
+    <string name="dialog_sensor_title">Select thermal sensor (SOCD)</string>
+
+    <string name="section_apps_count">AUTO-LAUNCH APPS (ON: %1$d)</string>
+    <string name="hint_app_search">Search by name or package...</string>
+
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_apply">Apply</string>
+    <string name="color_presets">Quick presets:</string>
+    <string name="quick_pin">Pin</string>
+    <string name="quick_unpin">Unpin</string>
+    <string name="quick_hide">Hide</string>
+    <string name="quick_more">More…</string>
+</resources>

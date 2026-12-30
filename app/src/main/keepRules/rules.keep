@@ -1,0 +1,6 @@
+-keep class com.perfx.monitor.telemetry.TelemetryUserService { *; }
+-keep class com.perfx.monitor.ITelemetryService { *; }
+-keep class com.perfx.monitor.ITelemetryService$Stub { *; }
+-keep class com.perfx.monitor.ITelemetryService$Stub$Proxy { *; }
+-keep class rikka.shizuku.** { *; }
+-keep class moe.shizuku.** { *; }

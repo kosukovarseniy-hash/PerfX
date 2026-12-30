@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Perf X</string>
+    <string name="tile_pin_label">Perf X: Закреп.</string>
+    <string name="tile_pinned">Закреплён</string>
+    <string name="tile_unpinned">Откреплён</string>
+    <string name="shortcut_enable">Включить</string>
+    <string name="shortcut_disable">Выключить</string>
+    <string name="shortcut_toggle">Переключить</string>
+    <string name="notif_channel_name">Системный сервис</string>
+    <string name="notif_text">Perf X</string>
+    <string name="accessibility_desc">Определяет запуск выбранных игр и автоматически показывает или скрывает виджет Perf X без опроса в фоне.</string>
+
+    <string name="main_subtitle">Мониторинг производительности • From OneUI • For OneUI</string>
+
+    <string name="section_permissions">РАЗРЕШЕНИЯ</string>
+    <string name="btn_grant">Выдать</string>
+    <string name="btn_enable_action">Включить</string>
+    <string name="btn_request">Запросить</string>
+    <string name="btn_open">Открыть</string>
+    <string name="perm_overlay_ok">Поверх других окон: ✓</string>
+    <string name="perm_overlay_missing">Поверх других окон: нет</string>
+    <string name="perm_overlay_hint">Выдайте разрешение «Поверх других окон»</string>
+    <string name="perm_usage_ok">Определение игр (резерв): ✓</string>
+    <string name="perm_usage_missing">Определение игр (резерв): нет</string>
+    <string name="perm_a11y_ok">Спец. возможности (авто): ✓</string>
+    <string name="perm_a11y_missing">Спец. возможности (авто): нет</string>
+    <string name="perm_a11y_toast">Установленные приложения → Perf X → Вкл</string>
+    <string name="perm_a11y_hint">Если Android не даёт включить «Спец. возможности» — откройте «О приложении → Perf X → ⋮ → Разрешить ограниченные настройки».</string>
+    <string name="perm_shizuku_connected">Shizuku: ✓ подключён</string>
+    <string name="perm_shizuku_granted">Shizuku: ✓ права есть</string>
+    <string name="perm_shizuku_need_perm">Shizuku: нужны права</string>
+    <string name="perm_shizuku_not_running">Shizuku: не запущен</string>
+    <string name="toast_shizuku_connected">Shizuku подключён</string>
+    <string name="toast_shizuku_start_first">Сначала запустите приложение Shizuku</string>
+    <string name="toast_shizuku_already_active">Shizuku уже активен</string>
+    <string name="toast_shizuku_connect_first">Сначала подключите Shizuku</string>
+
+    <string name="section_controls">УПРАВЛЕНИЕ ВИДЖЕТОМ</string>
+    <string name="btn_on">Вкл</string>
+    <string name="btn_off">Выкл</string>
+    <string name="btn_toggle">Перекл.</string>
+    <string name="btn_pin">Закрепить виджет (пропускать клики в игру)</string>
+    <string name="btn_unpin">Открепить виджет (сейчас клики проходят сквозь)</string>
+    <string name="btn_reset_pos">Сбросить позицию виджета</string>
+    <string name="toast_pos_reset">Позиция виджета сброшена</string>
+    <string name="label_auto_collapse">Автосворачивание через 10 сек</string>
+    <string name="controls_hint">1 тап — свернуть • зажать и тянуть — двигать • 2 тапа — быстрое меню. Открепить всегда можно плиткой в шторке.</string>
+
+    <string name="section_layout">КОМПОНОВКА ПО УМОЛЧАНИЮ</string>
+    <string name="layout_vertical">Вертик.</string>
+    <string name="layout_horizontal">Горизонт.</string>
+    <string name="layout_square">Квадрат</string>
+    <string name="layout_vertical_short">Верт.</string>
+    <string name="layout_horizontal_short">Гориз.</string>
+    <string name="layout_square_short">Квадр.</string>
+
+    <string name="section_metrics">ПОКАЗАТЕЛИ И ПОРЯДОК (ПЕРЕТАЩИТЕ ЗА ≡)</string>
+    <string name="metric_desc_fps">Кадры/сек • 0–60/120 Гц (&lt;30 красный)</string>
+    <string name="metric_desc_cpu">Процессор • 0–100%</string>
+    <string name="metric_desc_gpu">Видеоядро • 0–100%</string>
+    <string name="metric_desc_temp">Батарея • 10–45 °C</string>
+    <string name="metric_desc_socd">Датчик SOCD • 0–80 °C</string>
+    <string name="metric_desc_ram">Оперативная память • 0–100%</string>
+    <string name="metric_desc_ping">TCP / HTTP пинг • 0–200 ms</string>
+
+    <string name="section_appearance">ВНЕШНИЙ ВИД ВИДЖЕТА</string>
+    <string name="label_bg_alpha">Непрозрачность фона: %1$d%%</string>
+    <string name="label_content_alpha">Непрозрачность текста и шкал: %1$d%%</string>
+    <string name="label_bg_color">Цвет фона виджета</string>
+    <string name="btn_pick">Выбрать</string>
+    <string name="label_border">Тонкая рамка (обводка)</string>
+    <string name="label_border_color">Цвет рамки</string>
+    <string name="label_scale">Масштаб: %1$d%%</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="label_narrow_mode">Narrow mode</string>
+    <string name="desc_narrow_mode">Делает плавающее окно компактнее</string>
+    <string name="narrow_on">Narrow mode: Вкл</string>
+    <string name="narrow_off">Narrow mode: Выкл</string>
+
+    <string name="section_telemetry">ОПРОС, ПИНГ И ДАТЧИК SOCD</string>
+    <string name="label_poll_interval">Обновление метрик (сек, 0.01 – 7200):</string>
+    <string name="label_ping_interval">Обновление пинга (сек, 0.01 – 7200):</string>
+    <string name="btn_ok">Ок</string>
+    <string name="toast_interval_range">Введите число от 0.01 до 7200</string>
+    <string name="toast_poll_saved">Метрики: %1$s сек</string>
+    <string name="toast_ping_saved">Пинг: %1$s сек</string>
+    <string name="hint_poll_default">Рекомендуется 0.5–1.0 сек.</string>
+    <string name="hint_poll_warn">⚠ Повышенная нагрузка на CPU в играх (рекомендуется 0.5–1.0 сек).</string>
+    <string name="hint_poll_critical">⚠ Очень высокая нагрузка на CPU, нагрев и расход батареи!</string>
+    <string name="hint_ping_default">Рекомендуется 1.0–2.0 сек.</string>
+    <string name="hint_ping_warn">⚠ Частый пинг повышает расход трафика и батареи.</string>
+    <string name="label_ping_mode">Режим измерения пинга:</string>
+    <string name="ping_mode_auto">Авто</string>
+    <string name="ping_mode_tcp">TCP</string>
+    <string name="ping_mode_http">HTTP</string>
+    <string name="hint_ping_mode">Авто: без VPN использует TCP, с VPN автоматически переходит на HTTP 204.</string>
+    <string name="hint_ping_host">Сервер TCP (8.8.8.8) или http(s)://...</string>
+    <string name="toast_ping_host_saved">Сервер пинга: %1$s</string>
+    <string name="label_thermal_sensor">Датчик SOCD: %1$s</string>
+    <string name="toast_sensors_unavailable">Список датчиков недоступен</string>
+    <string name="dialog_sensor_title">Выбор термодатчика (SOCD)</string>
+
+    <string name="section_apps_count">ПРИЛОЖЕНИЯ ДЛЯ АВТОЗАПУСКА (ВКЛ: %1$d)</string>
+    <string name="hint_app_search">Поиск по названию или пакету...</string>
+
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_apply">Применить</string>
+    <string name="color_presets">Быстрые пресеты:</string>
+    <string name="quick_pin">Закрепить</string>
+    <string name="quick_unpin">Открепить</string>
+    <string name="quick_hide">Скрыть</string>
+    <string name="quick_more">Ещё…</string>
+</resources>
