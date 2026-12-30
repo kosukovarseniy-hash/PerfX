@@ -85,8 +85,6 @@ Android requires foreground services to stay visible as a notification, though P
 
 Open in Android Studio (AGP 9.4+, Kotlin built-in, Kotlin DSL), sync Gradle, and build a **release** APK (`app/src/main/keepRules/rules.keep` keeps Shizuku/AIDL classes intact under full R8 optimization).
 
-> **Note:** Do not commit your `.jks` / `.keystore` signing keys or `local.properties`.
-
 ---
 
 ## Описание и подробная инструкция по запуску (RU)
@@ -139,6 +137,9 @@ Open in Android Studio (AGP 9.4+, Kotlin built-in, Kotlin DSL), sync Gradle, and
 
 ---
 
+P.s: Никогда не читал ридми и начинать не планирую, писал гидроген, все претензии к нему.
+
+---
 ## Credits
 
 - Author & Maintainer: Gemini Helium
